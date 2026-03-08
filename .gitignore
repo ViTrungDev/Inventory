@@ -1,0 +1,12 @@
+# Các file đã biên dịch
+bin/
+obj/
+
+# Các file tạm của Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# File cấu hình database chứa mật khẩu 
+appsettings.json
